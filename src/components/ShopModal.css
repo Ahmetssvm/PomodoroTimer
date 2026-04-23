@@ -1,0 +1,185 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 2rem;
+  position: relative;
+  background: rgba(30, 25, 25, 0.85); /* Darker warm background */
+  
+  /* Custom Scrollbar for Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: rgba(232, 195, 97, 0.3) rgba(0, 0, 0, 0.2);
+}
+
+/* Custom Scrollbar for Webkit (Chrome, Safari, Edge) */
+.modal-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.modal-content::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  margin: 4px;
+}
+
+.modal-content::-webkit-scrollbar-thumb {
+  background: rgba(232, 195, 97, 0.3); /* Premium amber tint matching coins */
+  border-radius: 8px;
+}
+
+.modal-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 195, 97, 0.6);
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: var(--text-secondary);
+  transition: color 0.2s ease;
+}
+
+.close-btn:hover {
+  color: var(--text-primary);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-right: 2rem;
+}
+
+.modal-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.shop-coins {
+  background: rgba(232, 195, 97, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 99px;
+  border: 1px solid rgba(232, 195, 97, 0.3);
+}
+
+.pets-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.pet-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--panel-border);
+  padding: 1rem;
+  border-radius: 16px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.pet-card:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-2px);
+}
+
+.pet-card.owned {
+  background: rgba(255, 255, 255, 0.02);
+  opacity: 0.8;
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+.pet-icon-container {
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.pet-icon {
+  font-size: 2rem;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
+}
+
+.pet-info {
+  flex-grow: 1;
+}
+
+.pet-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.pet-info p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.pet-action {
+  flex-shrink: 0;
+}
+
+.buy-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 99px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.buy-btn.can-buy {
+  background: var(--color-long-break);
+  color: #1a1515;
+}
+
+.buy-btn.can-buy:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(232, 195, 97, 0.3);
+}
+
+.buy-btn.cannot-buy {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+}
+
+.owned-badge {
+  font-size: 0.85rem;
+  color: var(--color-short-break);
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--color-short-break);
+  border-radius: 99px;
+  background: rgba(240, 155, 89, 0.1);
+}

@@ -1,0 +1,40 @@
+.timer-container {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer-svg {
+  position: absolute;
+  transform: rotate(-90deg);
+}
+
+.timer-circle-bg {
+  fill: none;
+  stroke: var(--panel-border);
+  stroke-width: 8;
+}
+
+.timer-circle-progress {
+  fill: none;
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s linear, stroke 0.8s ease, filter 0.8s ease;
+}
+
+.timer-text-container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.timer-text {
+  font-size: 5.5rem;
+  font-weight: 700;
+  letter-spacing: -2px;
+  font-variant-numeric: tabular-nums;
+  transition: color 0.8s ease, text-shadow 0.8s ease;
+}

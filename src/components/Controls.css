@@ -1,0 +1,44 @@
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.control-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.8s ease;
+}
+
+.control-btn:active {
+  transform: scale(0.95);
+}
+
+.play-pause-btn {
+  width: 80px;
+  height: 80px;
+  color: #fff;
+}
+
+.play-pause-btn:hover {
+  transform: translateY(-2px);
+}
+
+.play-icon {
+  margin-left: 4px; /* visually center the play triangle */
+}
+
+.reset-btn {
+  width: 56px;
+  height: 56px;
+  color: var(--text-secondary);
+  border: 1px solid var(--panel-border);
+}
+
+.reset-btn:hover {
+  color: var(--text-primary);
+  background-color: rgba(255, 255, 255, 0.1);
+}
